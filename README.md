@@ -4,6 +4,6 @@
 
 One exact BTC/USDT daily-close call for 7 December plus one sentence of concrete reasoning, written by `main.ts` to `$MAKEFUN_OUTPUT_DIR/entry.txt` with the 1–240 character gate enforced in code.
 
-Call: **$42,638** — Monday ETF outflows extend the crash-week slide through $43,000, but bids at the $42,500 wick low and reset funding stop a deeper liquidation cascade.
+Call: **$42,638** — Monday ETF outflows drag the crash-week slide below $43,000, but bids defending the $42,500 wick low and reset funding stall forced selling just above support.
 
 Run: `MAKEFUN_OUTPUT_DIR=/tmp/out node --experimental-strip-types main.ts` (or any TypeScript runner).

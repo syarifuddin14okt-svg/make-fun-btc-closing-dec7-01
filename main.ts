@@ -1,12 +1,13 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// Revised call: from ~$43,200 on 6 Dec after a crash week, Monday ETF
-// outflows should extend the slide through the $43,000 round number, but
-// bids at the $42,500 wick low plus reset funding argue against a deeper
-// liquidation cascade, so the close lands just above that support.
+// Final revision after testing the draft: "cap the downside" was too
+// vague about why the close holds above support, so the final wording
+// names the defence of the $42,500 wick low and reset funding stalling
+// forced selling, which is what pins $42,638 just above that level
+// after Monday ETF outflows drag price below $43,000.
 const entry =
-  "BTC closes 7 Dec at $42,638: Monday ETF outflows extend the crash-week slide through $43,000, but bids at the $42,500 wick low and reset funding stop a deeper liquidation cascade.";
+  "BTC closes 7 Dec at $42,638: Monday ETF outflows drag the crash-week slide below $43,000, but bids defending the $42,500 wick low and reset funding stall forced selling just above support.";
 
 // Gate: UTF-8 text, 1-240 chars, not only whitespace, one exact price.
 const chars = [...entry].length;
